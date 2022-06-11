@@ -1,4 +1,4 @@
-# Name convention C sharp
+# Name convention CSharp
 * Tên file: `PlayerMovement.cs`
 * Tên biến: `private float moveSpeed`
 * Tên hàm: `public void ThrowShuriken(){}`
