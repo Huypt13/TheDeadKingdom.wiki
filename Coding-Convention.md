@@ -5,7 +5,9 @@
 * Tên hằng số: `private const NUMBER_PLAYER`
 
 ***
-# Name convention js : tương tự CSharp
+# Name convention js 
+Lấy nhóm này làm vì dụ:
+https://github.com/airbnb/javascript
 
 ***
 
