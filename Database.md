@@ -26,7 +26,7 @@
 * createdAt
 * finishedAt
 
-# BoxUser
+# Boxes
 * boxId
 * userId
 * boughtAt
