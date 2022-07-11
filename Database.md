@@ -9,7 +9,7 @@
 * Password
 * Wallet Address
 
-# TankUser (NFT đã release chỉ số)
+# TankUser (NFT đã open chỉ số)
 * userId
 * tankId
 * remaining
@@ -23,9 +23,11 @@
 * buyer
 * nftContract
 * isSelling
-* createAt
-* finishAt
+* createdAt
+* finishedAt
 
 # BoxUser
 * boxId
 * userId
+* boughtAt
+* openedAt
