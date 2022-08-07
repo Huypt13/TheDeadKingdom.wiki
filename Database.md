@@ -13,8 +13,11 @@
 * userId
 * tankId
 * remaining
-* price
 * nftId
+* openDate
+* buyDate
+
+
 
 # MarketplaceItem
 * marketplaceItemId
@@ -27,8 +30,9 @@
 * createdAt
 * finishedAt
 
+
+
 # Boxes
-* boxId
-* userId
-* boughtAt
-* openedAt
+* price
+* image
+* rate { level  }
