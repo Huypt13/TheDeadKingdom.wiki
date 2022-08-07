@@ -33,6 +33,6 @@
 
 
 # Boxes
-* price
+* price : 100
 * image
 * rate { level  }
