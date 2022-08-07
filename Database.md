@@ -14,6 +14,7 @@
 * tankId
 * remaining
 * price
+* nftId
 
 # MarketplaceItem
 * marketplaceItemId
