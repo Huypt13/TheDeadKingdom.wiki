@@ -16,6 +16,7 @@
 * nftId
 * openDate
 * buyDate
+* boxId
 
 
 
